@@ -1,0 +1,4 @@
+edge-tts
+flask
+miniaudio
+gunicorn
